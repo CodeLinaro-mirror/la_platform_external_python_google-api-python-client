@@ -5,11 +5,12 @@ third_party {
     type: HOMEPAGE
     value: "https://pypi.org/project/google-api-python-client/"
   }
-  url {
-    type: GIT
-    value: "https://github.com/google/google-api-python-client"
+  identifier {
+    type: "Git"
+    value: "https://github.com/googleapis/google-api-python-client.git"
+    version: "d038bf64c90f2444aaa51912f65a8cdc1ccc95c1"
+    closest_version: "v2.34.0"
   }
-  version: "v2.34.0"
   license_type: NOTICE
   last_upgrade_date {
     year: 2022
